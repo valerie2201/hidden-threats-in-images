@@ -1,0 +1,130 @@
+[
+ {
+  "image": "ai_label_test.jpg",
+  "edit": "original",
+  "label_survived": true,
+  "ai_label": "made by AI",
+  "tamper_detected": false,
+  "verdict": "AI label found (signed): made by AI"
+ },
+ {
+  "image": "ai_label_test.jpg",
+  "edit": "re-saved as JPEG",
+  "label_survived": false,
+  "ai_label": "",
+  "tamper_detected": false,
+  "verdict": "No information. Can't tell if it's real or AI (labels are often stripped)."
+ },
+ {
+  "image": "ai_label_test.jpg",
+  "edit": "converted to PNG",
+  "label_survived": false,
+  "ai_label": "",
+  "tamper_detected": false,
+  "verdict": "No information. Can't tell if it's real or AI (labels are often stripped)."
+ },
+ {
+  "image": "ai_label_test.jpg",
+  "edit": "cropped 5%",
+  "label_survived": false,
+  "ai_label": "",
+  "tamper_detected": false,
+  "verdict": "No information. Can't tell if it's real or AI (labels are often stripped)."
+ },
+ {
+  "image": "ai_label_test.jpg",
+  "edit": "resized 50%",
+  "label_survived": false,
+  "ai_label": "",
+  "tamper_detected": false,
+  "verdict": "No information. Can't tell if it's real or AI (labels are often stripped)."
+ },
+ {
+  "image": "ai_label_test.jpg",
+  "edit": "screenshot (pixels only)",
+  "label_survived": false,
+  "ai_label": "",
+  "tamper_detected": false,
+  "verdict": "No information. Can't tell if it's real or AI (labels are often stripped)."
+ },
+ {
+  "image": "ai_label_test.jpg",
+  "edit": "pixels changed, label kept",
+  "label_survived": true,
+  "ai_label": "made by AI",
+  "tamper_detected": true,
+  "verdict": "WARNING: signed label present but the file was changed after signing"
+ },
+ {
+  "image": "c2pa_sample_C.jpg",
+  "edit": "original",
+  "label_survived": true,
+  "ai_label": "made by a computer program",
+  "tamper_detected": false,
+  "verdict": "AI label found (signed): made by a computer program"
+ },
+ {
+  "image": "c2pa_sample_C.jpg",
+  "edit": "re-saved as JPEG",
+  "label_survived": false,
+  "ai_label": "",
+  "tamper_detected": false,
+  "verdict": "No information. Can't tell if it's real or AI (labels are often stripped)."
+ },
+ {
+  "image": "c2pa_sample_C.jpg",
+  "edit": "converted to PNG",
+  "label_survived": false,
+  "ai_label": "",
+  "tamper_detected": false,
+  "verdict": "No information. Can't tell if it's real or AI (labels are often stripped)."
+ },
+ {
+  "image": "c2pa_sample_C.jpg",
+  "edit": "cropped 5%",
+  "label_survived": false,
+  "ai_label": "",
+  "tamper_detected": false,
+  "verdict": "No information. Can't tell if it's real or AI (labels are often stripped)."
+ },
+ {
+  "image": "c2pa_sample_C.jpg",
+  "edit": "resized 50%",
+  "label_survived": false,
+  "ai_label": "",
+  "tamper_detected": false,
+  "verdict": "No information. Can't tell if it's real or AI (labels are often stripped)."
+ },
+ {
+  "image": "c2pa_sample_C.jpg",
+  "edit": "screenshot (pixels only)",
+  "label_survived": false,
+  "ai_label": "",
+  "tamper_detected": false,
+  "verdict": "No information. Can't tell if it's real or AI (labels are often stripped)."
+ },
+ {
+  "image": "c2pa_sample_C.jpg",
+  "edit": "pixels changed, label kept",
+  "label_survived": true,
+  "ai_label": "made by a computer program",
+  "tamper_detected": true,
+  "verdict": "WARNING: signed label present but the file was changed after signing"
+ },
+ {
+  "image": "any photo",
+  "edit": "fake AI note added",
+  "label_survived": false,
+  "ai_label": "",
+  "tamper_detected": false,
+  "verdict": "AI hints in metadata (not signed, could be fake)"
+ },
+ {
+  "image": "ai_label_test.jpg",
+  "edit": "label removed + fake camera info",
+  "label_survived": false,
+  "ai_label": "",
+  "tamper_detected": false,
+  "verdict": "Camera info only (not signed, could be fake). Can't confirm it's real."
+ }
+]
